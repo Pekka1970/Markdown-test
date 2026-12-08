@@ -4,4 +4,4 @@
 
 **FET STIL**
 *KURSIV STIL*
-<html><u> UNDERSTRUKEN TEXT </u></html>
+<u>UNDERSTRUKEN TEXT</u>
