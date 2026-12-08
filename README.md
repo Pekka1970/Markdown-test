@@ -2,6 +2,6 @@
 
 ## Teckenformateringar 
 
-** FET STIL **
-* KURSIV STIL *
-<u> UNDERSTRUKEN TEXT </u>
+**FET STIL**
+*KURSIV STIL*
+<html><u> UNDERSTRUKEN TEXT </u></html>
